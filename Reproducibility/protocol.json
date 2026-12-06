@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "status": "frozen before new scoring; previously reported aggregates known; archived real examples are exploratory",
+  "cohorts": {
+    "MDD": "All 20 frozen archival loci; decision sentinel is first three archived lead-P ordered loci; no substitutions",
+    "OneK1K": "All 20 archived naive/immature B chr1 genes across EUR FIN AFR; decision sentinels first three by frozen marginal lead significance (original archive order); no substitutions"
+  },
+  "engine": "Original SuSiE 2.0.0 commits/seeds/arms; same SNP index, Z, effective N and engine within locus; any added panel applied to same harmonized SNPs",
+  "matching": "Common allele-oriented index; one-to-one maximize number of pairs at Jaccard>=0.5 then total Jaccard; exact identity separately; zero-vs-zero separate; record unmatched sets, leads, PIP",
+  "retention": "Across compared same-engine raw and projected outputs, retain exact-member, same CS lead; review any altered or unmatched CS; report both empty and unavailable separately; also count top marginal/index lead membership of any CS as transparent litmus test; no truth classification",
+  "reference": "For surveillance rank same-ancestry eligible panels by RMS over-bound excess in the lead row (lead fixed by marginal abs Z). Score tie tolerance 1e-6; compare rank to lower raw null-MLE s_hat then larger n (ties within 1e-6); test pooled EUR versus non-FIN EUR in MDD sentinels if exact marker order and archived EUR R reproduce; compare projected/Raw geometry with the same reference and s_hat. OneK1K EUR is default ancestry-matched external panel; FIN/AFR are stress comparisons; no automated selection across ancestries or based on proxy distance. Verify improved selection only against matched target or external result, else mark unadjudicated.",
+  "gate": "upgrade only with verified exact target or independent task endpoint plus incremental actionable benefit over raw and rRSS; output changes with ambiguous correctness stay exploratory"
+}

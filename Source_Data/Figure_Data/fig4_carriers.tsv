@@ -1,0 +1,4 @@
+scenario	N	double	G_only	neither
+full_EUR	503	3	2	498
+omit_double	502	2	2	498
+omit_G_only	502	3	1	498

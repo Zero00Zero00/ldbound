@@ -1,0 +1,14 @@
+{
+  "MDD": {
+    "fits": 120,
+    "CS_scores": 145,
+    "max_score_difference": 4.8482051706599805e-12,
+    "max_s_difference": 4.872595382732214e-13
+  },
+  "OneK1K": {
+    "fits": 420,
+    "CS_scores": 788,
+    "max_score_difference": 4.994893387788579e-12,
+    "max_s_difference": 4.935607478273596e-12
+  }
+}

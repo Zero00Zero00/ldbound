@@ -1,0 +1,4 @@
+input	model	role
+1,104 array sample records	Dosage Pearson matrix	26 comparison sets
+981 linked RNA donor labels	981-donor genotype proxy	EUR projection closer in 10/10 genes
+982 inferred observations	Spearman, adjusted expression	Effective covariance unavailable

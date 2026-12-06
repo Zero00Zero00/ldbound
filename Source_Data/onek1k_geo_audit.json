@@ -1,0 +1,26 @@
+{
+  "pools": 75,
+  "declared_records": 1054,
+  "declared_distinct": 1048,
+  "unique_barcode_assignments": 981,
+  "repeated_pool_labels": 4,
+  "assigned_without_pool_listing": 0,
+  "pool_list_without_assignment": 67,
+  "label_second_minus_first": {
+    "1": 886,
+    "0": 144,
+    "-251": 4,
+    "-184": 1,
+    "-529": 1,
+    "-186": 2,
+    "-931": 3,
+    "-847": 1,
+    "-836": 2,
+    "-540": 1,
+    "-587": 1,
+    "-177": 1,
+    "-170": 1
+  },
+  "all_labels_numeric_pair": 1048,
+  "cell_n": 1306698
+}

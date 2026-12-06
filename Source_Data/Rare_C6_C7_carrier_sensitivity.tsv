@@ -1,0 +1,5 @@
+label	N_records	r	theta_G_C7
+LD bound	NA	0.701367836	-0.068206
+Full EUR	503	0.773045924	0.404638
+Omit double	502	0.705691151	-0.045305
+Omit G-only	502	0.865157208	1.656454

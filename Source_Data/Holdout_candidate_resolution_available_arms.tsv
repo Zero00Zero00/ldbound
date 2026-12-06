@@ -1,0 +1,6 @@
+arm	recovered	false_sets	total_sets	distinct_locus_candidates	mean_members	median_members
+raw	139	50	187	323	1.727	1
+shrink	139	47	184	309	1.679	1.0
+projection	139	32	170	291	1.712	1.0
+robust	139	21	157	278	1.771	2
+robust_projection	139	22	158	280	1.772	2.0

@@ -1,0 +1,233 @@
+{
+  "num_genes": 20,
+  "rows_unique": 2204,
+  "n_genotyped_frozen_rows": 2222,
+  "per_test_n_counts": {
+    "982": 2204
+  },
+  "max_stat_reconstruction_difference": 5.960464477539062e-07,
+  "median_p_log_error": 3.1086244689504336e-15,
+  "max_p_log_error": 9.3458574212902e-13,
+  "per_gene": {
+    "FCRL5": {
+      "order": 1,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 213,
+      "release_n_counts": {
+        "982": 213
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs7531685"
+    },
+    "RPS8": {
+      "order": 2,
+      "K": 83,
+      "unique_labels": 82,
+      "total_release_entries": 105,
+      "release_n_counts": {
+        "982": 105
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs11573562"
+    },
+    "CHI3L2": {
+      "order": 3,
+      "K": 120,
+      "unique_labels": 118,
+      "total_release_entries": 276,
+      "release_n_counts": {
+        "982": 276
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": null
+    },
+    "TSTD1": {
+      "order": 4,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 220,
+      "release_n_counts": {
+        "982": 220
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs2250174"
+    },
+    "KIAA0040": {
+      "order": 5,
+      "K": 104,
+      "unique_labels": 103,
+      "total_release_entries": 148,
+      "release_n_counts": {
+        "982": 148
+      },
+      "best_archive_Z_index": 24,
+      "best_archive_marker": "rs2269650"
+    },
+    "RPL11": {
+      "order": 6,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 179,
+      "release_n_counts": {
+        "982": 179
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs3753270"
+    },
+    "FCRL3": {
+      "order": 7,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 211,
+      "release_n_counts": {
+        "982": 211
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs3761959"
+    },
+    "MDM4": {
+      "order": 8,
+      "K": 120,
+      "unique_labels": 118,
+      "total_release_entries": 281,
+      "release_n_counts": {
+        "982": 281
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs1563828"
+    },
+    "DRAM2": {
+      "order": 9,
+      "K": 120,
+      "unique_labels": 118,
+      "total_release_entries": 276,
+      "release_n_counts": {
+        "982": 276
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs11102212"
+    },
+    "FAM177B": {
+      "order": 10,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 204,
+      "release_n_counts": {
+        "982": 204
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs2378607"
+    },
+    "RCSD1": {
+      "order": 11,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 249,
+      "release_n_counts": {
+        "982": 249
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs7543683"
+    },
+    "CCDC163P": {
+      "order": 12,
+      "K": 76,
+      "unique_labels": 76,
+      "total_release_entries": 93,
+      "release_n_counts": {
+        "982": 93
+      },
+      "best_archive_Z_index": 42,
+      "best_archive_marker": "rs4660306"
+    },
+    "SH3BGRL3": {
+      "order": 13,
+      "K": 87,
+      "unique_labels": 85,
+      "total_release_entries": 144,
+      "release_n_counts": {
+        "982": 144
+      },
+      "best_archive_Z_index": 54,
+      "best_archive_marker": "rs36024412"
+    },
+    "GALNT2": {
+      "order": 14,
+      "K": 120,
+      "unique_labels": 117,
+      "total_release_entries": 310,
+      "release_n_counts": {
+        "982": 310
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs2273967"
+    },
+    "ITGB3BP": {
+      "order": 15,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 253,
+      "release_n_counts": {
+        "982": 253
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs4630153"
+    },
+    "SLC2A1-AS1": {
+      "order": 16,
+      "K": 120,
+      "unique_labels": 119,
+      "total_release_entries": 152,
+      "release_n_counts": {
+        "982": 152
+      },
+      "best_archive_Z_index": 56,
+      "best_archive_marker": "rs12718444"
+    },
+    "CDC42": {
+      "order": 17,
+      "K": 120,
+      "unique_labels": 120,
+      "total_release_entries": 244,
+      "release_n_counts": {
+        "982": 244
+      },
+      "best_archive_Z_index": 60,
+      "best_archive_marker": "rs10917123"
+    },
+    "ECHDC2": {
+      "order": 18,
+      "K": 110,
+      "unique_labels": 107,
+      "total_release_entries": 150,
+      "release_n_counts": {
+        "982": 150
+      },
+      "best_archive_Z_index": 22,
+      "best_archive_marker": "rs562641"
+    },
+    "C1orf86": {
+      "order": 19,
+      "K": 120,
+      "unique_labels": 119,
+      "total_release_entries": 203,
+      "release_n_counts": {
+        "982": 203
+      },
+      "best_archive_Z_index": 42,
+      "best_archive_marker": "rs424079"
+    },
+    "RGS1": {
+      "order": 20,
+      "K": 82,
+      "unique_labels": 82,
+      "total_release_entries": 112,
+      "release_n_counts": {
+        "982": 112
+      },
+      "best_archive_Z_index": 43,
+      "best_archive_marker": "rs1323292"
+    }
+  }
+}

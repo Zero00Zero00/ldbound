@@ -1,0 +1,8 @@
+arm	recovered	total	false_sets	total_sets	path_plotted	distinct_locus_candidates
+raw	139	232	50	187	True	323
+shrink	139	232	47	184	True	309
+s_rss	139	232	43	181	False	306
+projection	139	232	32	170	True	291
+s_rss_proj	139	232	31	170	False	289
+robust	139	232	21	157	True	278
+robust_projection	139	232	22	158	True	280

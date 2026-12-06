@@ -1,0 +1,23 @@
+{
+  "records": 1104,
+  "unique_array_sample_ids": 1104,
+  "array_sample_ids_numeric_equal_index": 163,
+  "nonempty_sample_name": 0,
+  "nonempty_sample_group": 0,
+  "genotyped_target_keys": 6894,
+  "no_calls_target_keys": 4183,
+  "fingerprint_markers": 2957,
+  "fingerprint_marker_order_mismatch": 0,
+  "threshold_compared": 2300,
+  "minimum_concordance": 0.99,
+  "high_concordance_pairs": 23,
+  "cluster_count": 23,
+  "duplicate_surplus": 23,
+  "cluster_sizes": {
+    "2": 23
+  },
+  "concordance_range": [
+    0.9913419913419913,
+    1.0
+  ]
+}

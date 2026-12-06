@@ -1,0 +1,172 @@
+[
+  {
+    "gene": "FCRL5",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.4713574979988105,
+    "rna_subset_LD_frob_from_full": 1.3518625785891794,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.791547090902703,
+    "p_to_rna_subset": 6.779333857876503,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0017573585649331388
+  },
+  {
+    "gene": "RPS8",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "CHI3L2",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "TSTD1",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.5403001628213603,
+    "rna_subset_LD_frob_from_full": 1.4704950554816898,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.687198423376145,
+    "p_to_rna_subset": 6.660139911077012,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0015665482450723687
+  },
+  {
+    "gene": "KIAA0040",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "RPL11",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.4963700106440726,
+    "rna_subset_LD_frob_from_full": 1.3644639204221733,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.7658600572471554,
+    "p_to_rna_subset": 6.751208358310036,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0018365953708887098
+  },
+  {
+    "gene": "FCRL3",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.4707874178890914,
+    "rna_subset_LD_frob_from_full": 1.3227293116891732,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.789556820544677,
+    "p_to_rna_subset": 6.778755287031945,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0017245744183262176
+  },
+  {
+    "gene": "MDM4",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "DRAM2",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "FAM177B",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.49959624072480674,
+    "rna_subset_LD_frob_from_full": 1.3941340778759173,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.492380460584361,
+    "p_to_rna_subset": 6.467036526218323,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0014571881199777108
+  },
+  {
+    "gene": "RCSD1",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.5131560340161947,
+    "rna_subset_LD_frob_from_full": 1.3184704467999486,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.937008342773472,
+    "p_to_rna_subset": 6.901037801751573,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.001762349810183049
+  },
+  {
+    "gene": "CCDC163P",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.35435283162687503,
+    "rna_subset_LD_frob_from_full": 0.9870780541517344,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 4.517546022465355,
+    "p_to_rna_subset": 4.484872963979189,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0015981065237365261
+  },
+  {
+    "gene": "SH3BGRL3",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "GALNT2",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "ITGB3BP",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.5117452284078201,
+    "rna_subset_LD_frob_from_full": 1.4122522788963956,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.839530770307624,
+    "p_to_rna_subset": 6.806155463553766,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0015717310623327907
+  },
+  {
+    "gene": "SLC2A1-AS1",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "CDC42",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.48815419557215595,
+    "rna_subset_LD_frob_from_full": 1.4830605880344254,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 6.466356889367465,
+    "p_to_rna_subset": 6.428757189047636,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.0019455450169940805
+  },
+  {
+    "gene": "ECHDC2",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "C1orf86",
+    "status": "ambiguous_archive_marker_id"
+  },
+  {
+    "gene": "RGS1",
+    "status": "array_replayed",
+    "max_archive_LD_error": 0.0,
+    "dedup_array_n": 1081,
+    "rna_labels_subset_n": 981,
+    "dedup_array_LD_frob_from_full": 0.3578376437969536,
+    "rna_subset_LD_frob_from_full": 0.8657061656099976,
+    "n_eqtl_inputs": 982,
+    "raw_to_rna_subset": 4.750961042481173,
+    "p_to_rna_subset": 4.729170744590147,
+    "mean_abs_raw_RNA_subset_A2_EAF_difference_from_release": 0.00218679354440875
+  }
+]

@@ -1,0 +1,4 @@
+reference_state	eligible_directions	retained	retained_discordances	all_marginal_discordances
+missing_or_monomorphic	298	267	0	1
+raw_in_bounds	526	396	0	7
+raw_exceedance	276	213	0	1

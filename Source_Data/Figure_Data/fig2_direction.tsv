@@ -1,0 +1,13 @@
+model	architecture	draws	coefficients	point_C	point_E	box_C	box_E	point_retained_pct	box_retained_pct	point_pair_error_pct	box_pair_error_pct
+Sample_OLS	all_null	400	800	595	595	0	0	74.375	0.0	100.0	0.0
+Sample_OLS	single_causal	400	800	575	177	260	0	71.875	32.5	44.25	0.0
+Sample_OLS	weak_boundary	400	800	645	29	72	0	80.625	9.0	7.0	0.0
+Sample_OLS	concordant_dual	400	800	724	0	286	0	90.5	35.75	0.0	0.0
+Covar_5PC	all_null	400	800	585	585	0	0	73.125	0.0	100.0	0.0
+Covar_5PC	single_causal	400	800	561	164	228	1	70.125	28.5	41.0	0.25
+Covar_5PC	weak_boundary	400	800	627	27	50	0	78.375	6.25	6.75	0.0
+Covar_5PC	concordant_dual	400	800	709	0	252	0	88.625	31.5	0.0	0.0
+Kinship_LMM	all_null	400	800	585	585	0	0	73.125	0.0	100.0	0.0
+Kinship_LMM	single_causal	400	800	530	137	181	0	66.25	22.625	34.25	0.0
+Kinship_LMM	weak_boundary	400	800	598	32	40	0	74.75	5.0	7.75	0.0
+Kinship_LMM	concordant_dual	400	800	681	0	163	0	85.125	20.375	0.0	0.0

@@ -1,0 +1,6 @@
+status	count	denominator
+missing_or_monomorphic	149	550
+computable	401	550
+in_raw_bounds	263	401
+raw_exceedance	138	401
+raw_exceedance_pass_gcta20	133	138

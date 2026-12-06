@@ -1,0 +1,5 @@
+engine	recall_pp	recall_lo	recall_hi	false_pp	false_lo	false_hi
+SuSiE-RSS v2.0.0	5.5	2.0	9.25	-5.59	-9.36	-1.95
+CARMA v1.0, seeded	13.0	8.75	17.25	-11.92	-16.62	-7.01
+RSparsePro v1.0.0	1.75	-0.25	3.75	-1.29	-4.0	1.25
+SuSiE-rRSS v2.0.0	3.5	0.5	6.5	-0.21	-2.38	2.21

@@ -1,0 +1,17 @@
+regime_key	series_label	n_ref	n_architectures	mean_raw_oob_pct	mean_mono_ref
+rare_cis_same_pop	Same-pop rare cis	250	3	47.73	0.0
+rare_cis_same_pop	Same-pop rare cis	500	3	29.7	0.0
+rare_cis_same_pop	Same-pop rare cis	1000	3	15.18	0.0
+rare_cis_same_pop	Same-pop rare cis	2500	3	5.83	0.0
+rare_cis_subpop_mismatch	Subpop rare cis	250	3	46.2	0.0
+rare_cis_subpop_mismatch	Subpop rare cis	500	3	32.16	0.0
+rare_cis_subpop_mismatch	Subpop rare cis	1000	3	19.08	0.0
+rare_cis_subpop_mismatch	Subpop rare cis	2500	3	13.08	0.0
+real1000G_lowfreq_FIN_vs_EUR	1000G FIN vs EUR (low-freq)	250	3	36.31	0.0
+real1000G_lowfreq_FIN_vs_EUR	1000G FIN vs EUR (low-freq)	500	3	36.46	0.0
+real1000G_lowfreq_FIN_vs_EUR	1000G FIN vs EUR (low-freq)	1000	3	32.75	0.0
+real1000G_lowfreq_FIN_vs_EUR	1000G FIN vs EUR (low-freq)	2500	3	33.42	0.0
+real1000G_common_FIN_vs_EUR	1000G FIN vs EUR (common)	250	3	33.08	0.0
+real1000G_common_FIN_vs_EUR	1000G FIN vs EUR (common)	500	3	30.19	0.0
+real1000G_common_FIN_vs_EUR	1000G FIN vs EUR (common)	1000	3	33.92	0.0
+real1000G_common_FIN_vs_EUR	1000G FIN vs EUR (common)	2500	3	31.92	0.0

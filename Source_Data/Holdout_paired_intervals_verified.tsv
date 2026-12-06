@@ -1,0 +1,5 @@
+added	comparator	recovered	delta_FP	lo	hi	usable_bootstrap
+projection	s_rss	139	-11	-23.0	-2.0	2000
+projection	shrink	139	-15	-28.0	-6.0	2000
+s_rss_proj	s_rss	139	-12	-24.0	-4.0	2000
+robust_projection	robust	139	1	-7.0	6.0	2000

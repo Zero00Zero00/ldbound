@@ -1,0 +1,4 @@
+k	total_records	strict_records	complete_blocks	paired_records	practical_reached_cap	practical_iteration_records	strict_iteration_records	practical_median_iterations	strict_median_iterations	strict_max_iterations	max_matrix_difference	median_recordwise_max_matrix_difference	full_matrix_Frobenius_median	official_CS_lists_different	official_usable_differs	fallback_differs
+20	32	32	16	32	0	28	28	2.0	2.0	16	0.00021095011614602477	0.0	0.0	0	0	0
+200	32	32	16	32	0	28	28	34.5	202.5	1633	0.0020002595304686732	0.00015165343616960203	0.0018208437499424406	0	0	0
+500	32	26	10	20	4	32	20	106.5	862.5	4403	0.0011110652270635013	0.00021579645561681238	0.004832827659652308	0	0	0

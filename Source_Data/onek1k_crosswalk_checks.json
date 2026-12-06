@@ -1,0 +1,102 @@
+{
+  "annotated_with_unique_title_numeric_id": 1085,
+  "title_suffix_exact_array_match": 1085,
+  "reported_array_id_collision": 0,
+  "observed_RNA_with_unique_array_label": 981,
+  "fingerprints_duplicate_groups_annotated_counts": [
+    {
+      "regular_annotated": 2
+    },
+    {
+      "regular_annotated": 2
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 2
+    },
+    {
+      "regular_annotated": 2
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 2
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 2
+    },
+    {
+      "regular_annotated": 2
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    },
+    {
+      "regular_annotated": 1,
+      "title_only_or_not_mapped": 1
+    }
+  ],
+  "array_records_match_GEO_title_in_GSM_order": 1104,
+  "high_concordance_pair_counts_by_threshold": {
+    "0.99": 23,
+    "0.995": 22,
+    "0.999": 17,
+    "1.0": 13
+  },
+  "atlas_labels_in_GEO_observed": 981,
+  "atlas_labels_in_annotated_array": 981
+}

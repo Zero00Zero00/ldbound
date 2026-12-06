@@ -1,0 +1,13 @@
+model	arch	pt_C	pt_E	pt_cov_pct	pt_en_pct	pt_pair_err_pct	g2_C	g2_E	g2_cov_pct	g2_en_pct	g2_pair_err_pct
+Sample_OLS	all_null	595	595	74.38	74.38	100.0	0	0	0.0	0.0	0.0
+Sample_OLS	single_causal	575	177	71.88	22.12	44.25	260	0	32.5	0.0	0.0
+Sample_OLS	weak_boundary	645	29	80.62	3.62	7.0	72	0	9.0	0.0	0.0
+Sample_OLS	concordant_dual	724	0	90.5	0.0	0.0	286	0	35.75	0.0	0.0
+Covar_5PC	all_null	585	585	73.12	73.12	100.0	0	0	0.0	0.0	0.0
+Covar_5PC	single_causal	561	164	70.12	20.5	41.0	228	1	28.5	0.12	0.25
+Covar_5PC	weak_boundary	627	27	78.38	3.38	6.75	50	0	6.25	0.0	0.0
+Covar_5PC	concordant_dual	709	0	88.62	0.0	0.0	252	0	31.5	0.0	0.0
+Kinship_LMM	all_null	585	585	73.12	73.12	100.0	0	0	0.0	0.0	0.0
+Kinship_LMM	single_causal	530	137	66.25	17.12	34.25	181	0	22.62	0.0	0.0
+Kinship_LMM	weak_boundary	598	32	74.75	4.0	7.75	40	0	5.0	0.0	0.0
+Kinship_LMM	concordant_dual	681	0	85.12	0.0	0.0	163	0	20.38	0.0	0.0

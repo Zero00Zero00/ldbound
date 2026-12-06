@@ -1,0 +1,8 @@
+kind	name	retained	denominator	errors
+release	deCODE SomaScan	319	390	0
+release	Eldjarn Olink EUR	178	206	0
+release	Hawkes Olink EUR	274	314	0
+release	Hawkes Olink AFR	105	190	0
+rule	Frequency + box	876	1100	0
+rule	Absolute Z ratio	876	1100	1
+rule	Absolute Z	876	1100	5

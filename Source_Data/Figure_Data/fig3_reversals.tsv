@@ -1,0 +1,10 @@
+release	assay	gene	variant	position_partner	marginal	conditional	status
+deCODE SomaScan	`11187_11`	CLEC12A	1	`chr12:9965560` (`chr12:9984697`)	-0.3800	+0.3402	Unresolved
+deCODE SomaScan	`3858_5`	ACP1	1	`chr2:256414` (`chr2:277003`)	-0.0800	+0.4276	Unresolved
+UKB_Olink_EUR	`OID20666`	IL12B	1	`chr5:159297208` (`chr5:159346109`)	-0.3030	+0.1141	Unresolved
+UKB_Olink_EUR	`OID30783`	TF	2	`chr3:133762284` (`chr3:133760655`)	-0.0940	+0.2006	Unresolved
+deCODE SomaScan	`3216_2`	PIGR	2	`chr1:206945077` (`chr1:206937018`)	-0.0500	+0.0946	Unresolved
+UKB_WGS_EUR	`tbc1d23`	TBC1D23	2	`chr3:100318800` (`chr3:100285273`)	-0.0106	+0.0726	Unresolved
+deCODE SomaScan	`13597_20`	RAB31	1	`chr18:9696168` (`chr18:9696477`)	+0.1100	-0.1227	Unresolved
+UKB_Olink_EUR	`OID30616`	TBCA	1	`chr5:77758979` (`chr5:77775879`)	+0.0410	-0.1058	Unresolved
+UKB_WGS_EUR	`tex101`	TEX101	1	`chr19:43383205` (`chr19:43416460`)	+0.0549	-0.0403	Unresolved

@@ -1,0 +1,17 @@
+regime	Nref	raw_exceedance_pct
+Same-pop rare *cis* (`rare_cis_same_pop`)	250	47.73
+Same-pop rare *cis* (`rare_cis_same_pop`)	500	29.7
+Same-pop rare *cis* (`rare_cis_same_pop`)	1000	15.18
+Same-pop rare *cis* (`rare_cis_same_pop`)	2500	5.83
+Subpop rare *cis* (`rare_cis_subpop_mismatch`)	250	46.2
+Subpop rare *cis* (`rare_cis_subpop_mismatch`)	500	32.16
+Subpop rare *cis* (`rare_cis_subpop_mismatch`)	1000	19.08
+Subpop rare *cis* (`rare_cis_subpop_mismatch`)	2500	13.08
+1000G FIN vs. EUR (low-freq)	250	36.31
+1000G FIN vs. EUR (low-freq)	500	36.46
+1000G FIN vs. EUR (low-freq)	1000	32.75
+1000G FIN vs. EUR (low-freq)	2500	33.42
+1000G FIN vs. EUR (common)	250	33.08
+1000G FIN vs. EUR (common)	500	30.19
+1000G FIN vs. EUR (common)	1000	33.92
+1000G FIN vs. EUR (common)	2500	31.92

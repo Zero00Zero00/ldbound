@@ -1,0 +1,6 @@
+regime	windows	raw_flags	gcta20_flags	gcta05_flags	slalom_flags	kriging_flags
+Matched haplotype	100	0	NA	NA	NA	NA
+Finite diploid	100	100	0	0	64	29
+Separate draw, same pop.	100	100	0	39	73	93
+Subpop., out of bounds	100	100	5	87	74	89
+Subpop., in bounds	100	0	0	0	74	64
