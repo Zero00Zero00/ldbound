@@ -1,8 +1,28 @@
-# ldbound v1.1.2 and reproducibility files
+# ldbound v1.1.3
+
+**When a missing genotype correlation matters for conditional association tests**
+
+Can a missing study correlation change the conclusion for a particular target and partner? The screen command uses compatible same-sample marginal OLS summaries to identify which questions still require a correlation. Retain the reason for skipping a request if the equivalence margin could change.
+
+- [Software, examples and tests](Reproducibility/ldbound_v1.1.3) · [MIT licence for the software](Reproducibility/ldbound_v1.1.3/LICENSE)
+- [Versioned downloads](https://github.com/Zero00Zero00/ldbound/releases/tag/v1.1.3) · [Derived Source Data, replay scripts, wheel and Supplementary Information](https://github.com/Zero00Zero00/ldbound/releases/download/v1.1.3/ldbound-review.zip) · [Supplementary PDF](https://github.com/Zero00Zero00/ldbound/releases/download/v1.1.3/Supplementary-Information.pdf)
+- [Reproduction instructions](review/README.md) · [Release checksums](review/SHA256SUMS.txt)
+
+The tagged repository snapshot includes the same archive at review/ldbound-review.zip. Extract it into an empty directory. The current Source_Data and Reproducibility directories are **inside** that archive. The top-level historical Source_Data directory is retained for earlier analyses.
+
+## Quick start from the repository
+
+    python -m pip install Reproducibility/ldbound-1.1.3-py3-none-any.whl
+    python -m ldbound screen -i Reproducibility/ldbound_v1.1.3/examples/marginals.json
+    python -m ldbound screen -i Reproducibility/ldbound_v1.1.3/examples/bounds.json
+
+## Previous release
+
+### ldbound v1.1.2 and reproducibility files
 
 ldbound uses discovery effect-allele frequencies to bound linkage disequilibrium for evaluations of conditional direction and reference-based fine-mapping.
 
-## Software and analysis
+### Software and analysis
 
 - [ldbound software](Reproducibility/ldbound_v1.1.2) and its [MIT License](Reproducibility/ldbound_v1.1.2/LICENSE).
 - [Reproducibility guide](Reproducibility/README.md), including software versions and provider access routes.

@@ -1,0 +1,18 @@
+{
+  "title": "ldbound v1.1.3 for conditional association tests with incomplete genotype correlations",
+  "upload_type": "software",
+  "version": "1.1.3",
+  "creators": [
+    {
+      "name": "Xiao, Ningkun"
+    }
+  ],
+  "description": "<p>ldbound evaluates conditional association claims from compatible marginal ordinary least squares summaries. Version 1.1.3 includes the screen command, numerical tests and examples. The accompanying review archive in review/ contains derived Source Data, scripts and Supplementary Information for When a missing genotype correlation matters for conditional association tests. The MIT licence applies to ldbound software and tests only. Original provider records are excluded. Upstream terms and separate rights in the supplementary material remain applicable.</p>",
+  "license": "MIT",
+  "keywords": [
+    "linkage disequilibrium",
+    "conditional association",
+    "equivalence testing",
+    "summary statistics"
+  ]
+}
