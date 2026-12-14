@@ -10,6 +10,14 @@ Can a missing study correlation change the conclusion for a particular target an
 
 The tagged repository snapshot includes the same archive at review/ldbound-review.zip. Extract it into an empty directory. The current Source_Data and Reproducibility directories are **inside** that archive. The top-level historical Source_Data directory is retained for earlier analyses.
 
+## Cite and verify
+
+The [Zenodo v1.1.3 record](https://doi.org/10.5281/zenodo.25194567) archives the tagged repository. Extract review/ldbound-review.zip inside that snapshot for the study files.
+
+A separate [Table 1 check](Reproducibility/verify_table1.py) added after archival prints the seven workflow rows directly from the 812 scored fit records. From this repository run the following command with the path to the extracted study files.
+
+    python -B Reproducibility/verify_table1.py /path/to/extracted/archive
+
 ## Quick start from the repository
 
     python -m pip install Reproducibility/ldbound-1.1.3-py3-none-any.whl
